@@ -14,3 +14,4 @@ uv.lock
 .ipynb_checkpoints/
 output/*
 .env
+catboost_info/
